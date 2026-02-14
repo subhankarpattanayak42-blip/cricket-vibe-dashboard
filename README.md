@@ -28,3 +28,4 @@ Since Node.js was not detected in your environment, the project files have been 
 - **Mock Score API**: Updates scores randomly to simulate a live match. (`/api/scores`)
 - **Momentum Analysis**: "AI" backend analyzes run rate and wickets to determine the vibe (Cruising, Panicking, Bottling it). (`/api/momentum`)
 - **Sports Bar Aesthetic**: Dark mode UI with Tailwind CSS.
+# cricket-vibe-dashboard
